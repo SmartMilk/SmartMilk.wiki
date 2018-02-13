@@ -11,7 +11,7 @@ SmartMilk is a simple but effective embedded programming system that monitors th
 3. 4.7k pullup resistor
 4. Custom PCB (connecting the sensor to the raspberry pi)
 5. iPhone running custom ios app
-6. Milk container with milk
+6. Milk in a container 
 
 # Software
 
