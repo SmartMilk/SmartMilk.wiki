@@ -26,6 +26,6 @@ The communication protocol used in this project has yet to be finalized. Our cur
 
 The custom ios app will also allow the user to program in the expiry date of the milk, which the app will then use to remind the user the day before and on the day of expiration to replace their milk. 
 
-Additional graphical output will be sent to a PC monitor which displays the temperature of the milk in real time, and can be configured to display temperature in celsius, farenheit and kelvin. 
+Additional graphical output will be sent to a PC monitor which displays the temperature of the milk in real time, and can be configured to display temperature in celsius and farenheit. 
 
 
