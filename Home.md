@@ -2,7 +2,7 @@
 ## The Problem
 When sharing a house with lazy flatmates or family members, there are often times when they will leave the milk out of the fridge and forget to put it back in e.g before going out or going to bed, which can lead to the milk being unnecessarily spoiled long before its expiry date.
 ## The Solution
-SmartMilk is a simple but effective embedded programming system that monitors the temperature of the milk in real time, alerting the user's smartphone when the milk has been left out of the fridge for too long. The embedded program uses a custom-built ios app which will also allow the user to input and then track the expiry date of their milk. 
+SmartMilk is a simple but effective embedded programming system that monitors the temperature of the milk in real time, alerting the user's smartphone when the milk has been left out of the fridge for too long. 
 
 # Hardware
 
