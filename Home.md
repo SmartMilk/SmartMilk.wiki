@@ -10,22 +10,14 @@ SmartMilk is a simple but effective embedded programming system that monitors th
 2. DS18B20 Waterproof Temperature Sensor
 3. 4.7k pullup resistor
 4. Custom PCB (connecting the sensor to the raspberry pi)
-5. iPhone running custom ios app
+5. Smartphone (an iPhone is best suited, but communication with an android or Windows phone is also possible) 
 6. Milk in a container 
 
-# Software
-
-1. Raspbian (for programming the raspberry pi)
-2. QT (generates a GUI for the PC monitor)
-3. XCode (for programming the ios app) 
-
 # How it works
-The DS18B20 temperature sensor's probe is placed inside the user's milk carton (ideally this would be a re-usable bottle/container) and monitors the temperature of the milk. The sensor communicates with the raspberry pi (located externally) using Dallas 1-wire communication protocol. Once the temperature of the milk is approaching room temperature, the raspberry pi will, after a certain period of time, alert the user by sending a notification to their smartphone, notifying them on a custom ios app that the milk has reached unsafe temperatures and are at risk of spoiling their milk. As time further passes, 2 further notifications will be sent out: the first reminding the user that the milk is at critically unsafe temperatures, and the second recommending that the user dispose of the milk. We are currently researching and experimenting on making the time intervals between notifications as accurate as possible. 
+The DS18B20 temperature sensor's probe is placed inside the user's milk carton (ideally this would be a re-usable bottle/container) and monitors the temperature of the milk. The sensor communicates with the raspberry pi (located externally) using Dallas 1-wire communication protocol. Once the temperature of the milk is approaching room temperature, the raspberry pi will, after a certain period of time, alert the user by sending a notification to their smartphone, notifying them that the milk has reached unsafe temperatures and are at risk of spoiling their milk. As time further passes, 2 further notifications will be sent out: the first reminds the user that the milk is at critically unsafe temperatures, and the second recommends that the user dispose of the milk. We are currently researching and experimenting on making the time intervals between notifications as accurate as possible. 
 
-The communication protocol used in this project has yet to be finalized. Our current thought is to use bluetooth, but the extremely short range of the dongle means communication will be limited (and defeats the purpose of the system). We are looking into communicating with the iphone using MQTT, but this appears to be quite technically challenging. 
+Communication is delivered in two ways. The default communication will be to send an e-mail to the user, which allows this device to be compatible with Android and Windows phones. The software also offers communication via the prowl app to iPhone users, which will make communication more immediate (and more flashy). The pi will need a wi-fi connection in order to communicate. 
 
-The custom ios app will also allow the user to program in the expiry date of the milk, which the app will then use to remind the user the day before and on the day of expiration to replace their milk. 
-
-Additional graphical output will be sent to a PC monitor which displays the temperature of the milk in real time, and can be configured to display temperature in celsius and farenheit. 
+Additional graphical output will be sent to a PC monitor which uses QT5 to display the temperature of the milk in real time, and can be configured to display temperature in celsius and farenheit. 
 
 
