@@ -21,6 +21,7 @@ Communication is delivered in two ways. The default communication will be to sen
 Additional graphical output will be sent to a PC monitor which uses QT5 to display the temperature of the milk in real time, and can be configured to display temperature in celsius and farenheit. 
 
 # Getting the RPi-iPhone communication working
+For this project the 'Prowl' app was used, which sends messages to the iPhone automatically upon certain temperature measurements. To get this up and running, you need to do a quick test run first. 
 ## iPhone/android
 - go to https://www.prowlapp.com and create a prowl account (username and password).
 - generate an API key (for linking the phone to pi).
