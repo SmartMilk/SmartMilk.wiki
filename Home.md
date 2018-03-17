@@ -14,7 +14,7 @@ Three messages will be communicated to the user's phone:
  
 Additional graphical output will be sent to a PC monitor which uses Qt5 to display the temperature of the milk in real time, with buttons for displaying temperature in Celsius or Farenheit. 
 
-<add block diagram of how it works from presentation>
+**add block diagram of how it works from presentation**
 
 # Hardware
 1. Raspberry Pi (Model B Rev 2)
@@ -70,7 +70,7 @@ describe the process for getting the shell scripts to work from the cmd line (in
 # Software description
 Outline how all of the code works, and each of the functions.
 
-<add flowchart showing how the code works at each step``>
+**add flowchart showing how the code works at each step**
 
 # References
 [1] FDA 
