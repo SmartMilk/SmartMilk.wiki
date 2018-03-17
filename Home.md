@@ -42,5 +42,7 @@ From your home directory:
     - which you can then save (Ctrl+X) and write to the RPi directory (Enter).
     - now type that API key into the text editor for prowlApiKey.txt and save.
 - The last thing is now to send a test message to your phone from the command line using:
+
 `./prowl.pl -apikeyfile=prowlApiKey.txt -event="Test" -notification="Hello from RasPi"`
+
 after a few seconds, you show get a message on the RPi command line “Notification successfully posted.”, closely followed by a notification on your iPhone. DONE!
