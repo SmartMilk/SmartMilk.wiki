@@ -21,28 +21,27 @@ Communication is delivered in two ways. The default communication will be to sen
 Additional graphical output will be sent to a PC monitor which uses QT5 to display the temperature of the milk in real time, and can be configured to display temperature in celsius and farenheit. 
 
 # Getting the RPi-iPhone communication working
-
 ## iPhone/android
-- go to https://www.prowlapp.com and create a prowl account (username and password)
-- create an API key (for linking the phone to pi)
-- download app from app store onto iOS device 
-- open app: first prompted to enter login details 
-- app now open, showing message pane 
+- go to https://www.prowlapp.com and create a prowl account (username and password).
+- generate an API key (for linking the phone to pi).
+- download prowl app from app store onto iOS device (price: £2.99).
+- login using credentials.
 
 ## RPi
 From your home directory:
 - Install perl library dependencies onto pi for perl script to run: 
+
 `sudo apt-get install libwww-perl`
 - Make sure the perl script is authorised and executable:
+
 `sudo chmod u+x prowl.pl `
-- Now type `./prowl.pl` to see a list of command line options for the script. if this works, you’re jamming.
+- Now type `./prowl.pl` to see a list of command line options for the script.
 - Take a note of the API key (from https://www.prowlapp.com/api_settings.php) and put into a .txt file: 
     - you can do this by creating a .txt file on the RPi command line using:
 
 `    touch prowlApiKey.txt`
-    - which you can then save (Ctrl+X) and write to the RPi directory (Enter).
-    - now type that API key into the text editor for prowlApiKey.txt and save.
-- The last thing is now to send a test message to your phone from the command line using:
+    - now type that API key into the text editor and save.
+- The last thing is now to send a test message to your phone from the RPi command line using:
 
 `./prowl.pl -apikeyfile=prowlApiKey.txt -event="Test" -notification="Hello from RasPi"`
 
