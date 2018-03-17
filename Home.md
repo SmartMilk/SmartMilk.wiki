@@ -38,6 +38,7 @@ From your home directory:
 - Now type `./prowl.pl` to see a list of command line options for the script. if this works, you’re jamming.
 - Take a note of the API key (from https://www.prowlapp.com/api_settings.php) and put into a .txt file: 
     - you can do this by creating a .txt file on the RPi command line using:
+
 `    touch prowlApiKey.txt`
     - which you can then save (Ctrl+X) and write to the RPi directory (Enter).
     - now type that API key into the text editor for prowlApiKey.txt and save.
