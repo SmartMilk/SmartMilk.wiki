@@ -32,7 +32,6 @@ The following libraries and packages need to be installed on to your Pi:
 `sudo apt-get install libwww-perl`
 3. Linux display server:
 `sudo apt-get install xorg`
-4. UI for RPi (ask what this was)
 
 # Getting the RPi-iPhone communication working
 ## Command-line test
