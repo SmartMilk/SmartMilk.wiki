@@ -47,13 +47,14 @@ First you'll need to get Prowl on your smartphone:
 We utilise the perl script written for the Prowl application (written and developed by Zachary West: see description in the perl script), and have edited the original script to send three distinctive messages.
 
  From your pi's home directory:
-- Make sure the perl scripts are authorised and executable by typing:
-
-`sudo chmod u+x prowl1.pl prowl2.pl prowl3.pl`
+- Make sure the perl scripts are authorised and executable (see README.md).
 - Take a note of the API key (from https://www.prowlapp.com/api_settings.php) and copy and paste it into the prowlApiKey.txt file. 
 - The last thing is now to send a test message to your phone from the RPi command-line. For the first message, run the first perl script using:
 
-`./prowl1.pl`
+````
+cd Prowl_Scripts
+./prowl1.pl
+```
 
 After a few seconds, you should get a message on the RPi command line: “Notification successfully posted.”, closely followed by a notification on your iPhone - DONE! All of your notifications can be viewed from the app. 
 
