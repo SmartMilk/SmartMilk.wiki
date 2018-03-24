@@ -51,7 +51,7 @@ We utilise the perl script written for the Prowl application (written and develo
 - Take a note of the API key (from https://www.prowlapp.com/api_settings.php) and copy and paste it into the prowlApiKey.txt file. 
 - The last thing is now to send a test message to your phone from the RPi command-line. For the first message, run the first perl script using:
 
-````
+```
 cd Prowl_Scripts
 ./prowl1.pl
 ```
