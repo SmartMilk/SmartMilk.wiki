@@ -41,7 +41,7 @@ For this project the 'Prowl' app was used, which sends messages to the iPhone au
 First you'll need to get Prowl on your smartphone:
 - go to https://www.prowlapp.com and create a prowl account (username and password).
 - generate an API key (for linking the RPi and phone). This makes sure you send notifications to the right phone!
-- download Prowl from app store (price: £2.99) onto iOS device.
+- download Prowl from app store (price: £2.99) onto your iOS device.
 - open the app and log in using credentials.
 
 ### RPi
