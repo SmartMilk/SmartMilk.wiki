@@ -72,6 +72,10 @@ Outline how all of the code works, and each of the functions.
 
 **add flowchart showing how the code works at each step**
 
+# Team Roles
+Alexander Jamieson - Data Acquisition, Hardware, GUI, Debugging
+Calum MacLellan - Communication, GUI, Wiki handling, Debugging
+
 # References
 [1] FDA 
 
