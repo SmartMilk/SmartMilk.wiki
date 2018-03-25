@@ -74,6 +74,7 @@ Outline how all of the code works, and each of the functions.
 
 # Team Roles
 Alexander Jamieson - Data Acquisition, Hardware, GUI, Debugging
+
 Calum MacLellan - Communication, GUI, Wiki handling, Debugging
 
 # References
