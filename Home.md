@@ -5,21 +5,22 @@ When sharing a house with lazy flatmates or family members, there are often time
 SmartMilk is a simple, but effective embedded programming system that monitors the temperature of the milk in real time, alerting the user's smartphone when the milk has been left out of the fridge for too long. 
 
 # How it works
-The temperature sensor's probe is placed inside the user's milk container (ideally this would be a re-usable bottle/container) and monitors the temperature of the milk. The sensor communicates with the RPi (located externally) using Dallas 1-wire communication protocol. When certain milk temperature measurements are recorded, the RPi will alert the user by sending specific notifications to their smartphone on the condition of their milk. This all starts when the user leaves their milk out of the fridge. 
+The temperature sensor's probe is placed inside the user's milk container (ideally this would be a re-usable bottle/container) and monitors the temperature of the milk. The sensor communicates with the RPi (located externally) using Dallas 1-wire communication protocol. When certain milk temperature measurements are recorded, the RPi will alert the user by sending specific notifications to their smartphone on the condition of their milk via the Prowl app. This all starts when the user leaves their milk out of the fridge. 
 
 Three messages will be communicated to the user's phone:
 1. After 30 minutes, a message will be sent to warn the user that they have left their milk out of the fridge, and prompt them to put it back. This message is for those still at home who have merely forgotten about the milk. 
 2. When the milk has reached room temperature, the user will receive another notification warning them that they now have two hours to return it to the fridge.
 3. The final message will inform the user that their milk has been at room temperature for two hours, and that they should throw it out and buy more (as its highly recommended not to drink such milk!). 
  
-Additional graphical output will be sent to a PC monitor which uses Qt5 to display the temperature of the milk in real time, with buttons for displaying temperature in Celsius or Farenheit. The system can be 
+Additional graphical output will be sent to a PC monitor which uses Qt5 to display the temperature of the milk in real time, with buttons for displaying temperature in Celsius or Farenheit. The overall system can be viewed in the diagram below.
 
 ![alt text](https://github.com/SmartMilk/SmartMilk/blob/master/pics/smartmilkDiagram.png)
+Figure 1: Schematic of SmartMilk
 
 # Hardware
 1. Raspberry Pi (Model B Rev 2)
 2. DS18B20 Waterproof Temperature Sensor
-3. 4.7k pullup resistor
+3. 4.7k Ohm pullup resistor
 4. Custom PCB (connecting the sensor to the raspberry pi)
 5. Smartphone (an iPhone is best suited, but communication with an Android or Windows phone is also possible) 
 6. Milk in a container 
