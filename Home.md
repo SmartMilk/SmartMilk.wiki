@@ -12,7 +12,7 @@ Three messages will be communicated to the user's phone:
 2. When the milk has reached room temperature, the user will receive another notification warning them that they now have two hours to return it to the fridge.
 3. The final message will inform the user that their milk has been at room temperature for two hours, and that they should throw it out and buy more (as its highly recommended not to drink such milk!). 
  
-Additional graphical output will be sent to a PC monitor which uses Qt5 to display the temperature of the milk in real time, with buttons for displaying temperature in Celsius or Farenheit. The overall system can be viewed in the diagram below.
+Additional graphical output will be sent to a PC monitor which uses Qt5 to display the temperature of the milk (Tmilk) in real time, with buttons for displaying temperature in Celsius or Farenheit. The overall system can be viewed in the diagram below.
 
 ![alt text](https://github.com/SmartMilk/SmartMilk/blob/master/pics/smartmilkDiagram.png)
 Figure 1: Schematic of SmartMilk
