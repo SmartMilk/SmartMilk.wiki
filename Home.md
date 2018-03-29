@@ -30,8 +30,6 @@ The following libraries and packages need to be installed on to your Pi:
 `sudo apt-get install qtdeclarative5-dev-tools libqwt-qt5-dev`
 2. Prowl dependencies:
 `sudo apt-get install libwww-perl`
-3. Linux display server:
-`sudo apt-get install xorg`
 
 # Getting the RPi-iPhone communication working
 ## Command-line test
@@ -56,7 +54,13 @@ cd Prowl_Scripts
 ./prowl1.pl
 ```
 
-After a few seconds, you should get a message on the RPi command line: “Notification successfully posted.”, closely followed by a notification on your iPhone - DONE! All of your notifications can be viewed from the app. 
+After a few seconds, you should get a message on the RPi command line: 
+
+`Notification successfully posted.`
+
+closely followed by a notification on your iPhone. DONE! 
+
+All of your notifications can be viewed from the app. 
 
 ##  Automatic Prowl notifications 
 The previous section is merely for making sure the perl script can perform a basic communication with the phone app. This was, however, done manually from the RPi's command-line. This section walks through how to make the perl script send notifications from the main program automatically. 
