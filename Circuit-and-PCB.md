@@ -6,4 +6,6 @@ Which can then be constructed into a Printed Circuit Board (PCB), the schematic 
 
 ![](https://github.com/SmartMilk/SmartMilk/blob/master/PCB%20and%20Circuit/PCB.png)
 
+In the above diagram, the PCB dimensions are in mm. 
+
 If you do not have access to or have enough experience to create a PCB, no problem! The circuit is very easily replicable on a cheap breadboard. 
