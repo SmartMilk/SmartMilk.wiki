@@ -71,11 +71,6 @@ You can access the `prowl.pl` scripts to specify the message contents from the `
 ### Shell scripts
 describe the process for getting the shell scripts to work from the cmd line (initial test: make exec, then run ./shellscript.sh). now that this works, you'll know it'll work when the .cpp program calls system(); to execute it automatically.
 
-# Software description
-Outline how all of the code works, and each of the functions.
-
-**add flowchart showing how the code works at each step**
-
 # Team Roles
 Alexander Jamieson - Data Acquisition, Hardware, GUI, Debugging
 
