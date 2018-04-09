@@ -21,8 +21,8 @@ Figure 1: Schematic of SmartMilk
 1. Raspberry Pi (Model B Rev 2)
 2. DS18B20 Waterproof Temperature Sensor
 3. 4.7k Ohm pullup resistor
-4. Smartphone (an iPhone is best suited, but communication with an Android or Windows phone is also possible) 
-5. Milk in a container 
+4. iPhone
+5. Milk 
 
 # Configuring the RPi 
 The following libraries and packages need to be installed on to your Pi: 
