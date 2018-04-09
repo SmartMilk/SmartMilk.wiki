@@ -34,7 +34,7 @@ The following libraries and packages need to be installed on to your Pi:
 # Getting the RPi-iPhone communication working
 ## Command-line test
 For this project the 'Prowl' app was used, which sends messages to the iPhone automatically upon certain temperature measurements. To get this up and running, you need to do a quick command-line test run first to make sure it's all working. 
-###  Phone
+###  Phone (iPhone only)
 First you'll need to get Prowl on your smartphone:
 - go to https://www.prowlapp.com and create a prowl account (username and password).
 - generate an API key (for linking the RPi and phone). This makes sure you send notifications to the right phone!
