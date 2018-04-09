@@ -3,7 +3,7 @@ task / environment.
 
 -TBD
 
-2. Overall latency permitted between physcial event and output (control output
+2. Overall latency permitted between physical event and output (control output
 or display of data).
 
 -TBD
