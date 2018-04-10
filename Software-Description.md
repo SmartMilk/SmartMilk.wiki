@@ -1,7 +1,9 @@
 The software developed for this project has been written predominantly in C++, accessible through github via this link:
 https://github.com/SmartMilk/SmartMilk
 
-The scripts contained within the repository serve distinctive purposes, and this page describes the main components (or classes) of each of these scripts, and their purpose towards the overall software.
+The scripts contained within the repository serve distinctive purposes, and this page describes the main components (or classes) of each of these scripts, and their purpose towards the overall software. 
+
+_[Note: numeric list (1., 2., etc) specifies the program and its overall purpose; bullet points define the functions contained within that program.]_
 
 ## Qt5 Graphical User Interface (GUI)
 The programs involved in the design and construction of the Qt5 GUI are listed below:
@@ -12,18 +14,18 @@ The programs involved in the design and construction of the Qt5 GUI are listed b
 
 3. `window.cpp`: contains the implementations of the everything defined in `window.h`. Also defines the shell scripts for accessing prowl scripts, in addition to the function for reading temperature measurements from the DS18B20 probe.
 
-- 
+- `shellScript1, shellScript2, and shellScript3`: to send the messages to your phone automatically (as opposed to sending them manually, via the Home page instructions) we defined three shell scripts at the beginning of the window.cpp program, one for each prowl.pl script. The shell scripts act as a bridge between the Perl and C++ programs, and work by accessing their respective prowl scripts using the `perl` command, and then running when a particular condition is satisfied. The appropriate shell script is then called by invoking the `system()` function. 
 
 ## Prowl App Communication
 The scripts involved in sending and receiving the user-defined messages from the RPi to the smartphone app, respectively, are listed below:
 
-1. `prowl1.pl`
+1. `prowl1.pl`: contains ... Called from `shellScript1` when `system(shellScript1);` is executed. 
 
 
-2. `prowl2.pl`
+2. `prowl2.pl`: contains ... Called from `shellScript2` when `system(shellScript2);` is executed.
 
 
-3. `prowl3.pl`
+3. `prowl3.pl`: contains ... Called from `shellScript3` when `system(shellScript3);` is executed.
 
 
 4. `prowlApiKey.txt`: contains your Prowl API key generated from the website (see Home page). This is accessed by each of the `prowl.pl` scripts for specifying your Prowl account as the location to send the messages to. Copy and paste your own API key into this file.
