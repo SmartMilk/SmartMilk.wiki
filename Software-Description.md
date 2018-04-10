@@ -16,6 +16,8 @@ The programs involved in the design and construction of the Qt5 GUI are listed b
 
 - `shellScript1, shellScript2, and shellScript3`: to send the messages to your phone automatically (as opposed to sending them manually, via the Home page instructions) we defined three shell scripts at the beginning of the window.cpp program, one for each prowl.pl script. The shell scripts act as a bridge between the Perl and C++ programs, and work by accessing their respective prowl scripts using the `perl` command, and then running when a particular condition is satisfied. The appropriate shell script is then called by invoking the `system()` function. 
 
+- `tempreadbuster()`: function for reading the temperature measurements, and storing the values in the `a` pointer variable. Sets up path to DS18B20, opens w1 devices directory, and reads temperature infinitely until program stopped. Closes open w1 files after each iteration to clean up space for next reading.
+
 ## Prowl App Communication
 The scripts involved in sending and receiving the user-defined messages from the RPi to the smartphone app, respectively, are listed below:
 
