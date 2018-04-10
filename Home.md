@@ -50,26 +50,16 @@ We utilise the perl script written for the Prowl application (written and develo
 - The last thing is now to send a test message to your phone from the RPi command-line. For the first message, run the first perl script using:
 
 ```
-cd Prowl_Scripts
 ./prowl1.pl
 ```
-
-After a few seconds, you should get a message on the RPi command line: 
+After a few seconds you should get a message on the RPi command line: 
 
 `Notification successfully posted.`
 
-closely followed by a notification on your iPhone. DONE! 
-
-All of your notifications can be viewed from the app. 
-
-##  Automatic Prowl notifications 
-The previous section is merely for making sure the perl script can perform a basic communication with the phone app. This was, however, done manually from the RPi's command-line. This section walks through how to make the perl script send notifications from the main program automatically. 
+closely followed by a notification on your iPhone. If this works, then the communication protocol is sorted and you'll know that the automatic transmission/receiving of messages will work too (see Software page).
 
 ### Specify options
-You can access the `prowl.pl` scripts to specify the message contents from the `nano` editor. We have defined these within three separate scripts (prowl1, prowl2 and prowl3) for each of the three messages, but you're free to change them as you see fit. Do this from the `$options` commands. 
-
-### Shell scripts
-describe the process for getting the shell scripts to work from the cmd line (initial test: make exec, then run ./shellscript.sh). now that this works, you'll know it'll work when the .cpp program calls system(); to execute it automatically.
+You can access the `prowl.pl` scripts to specify the message contents from the `nano` editor. We have defined these within three separate scripts (prowl1, prowl2 and prowl3) for each of the three messages, but you're free to change them as you see fit. Do this from the `$options` commands from line 51 onwards.    
 
 # Team Roles
 Alexander Jamieson - Data Acquisition, Hardware, GUI, Debugging
