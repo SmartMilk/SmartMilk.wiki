@@ -40,6 +40,6 @@ It works through completing the following steps:
  
 to generate `Makefile`, which instructs the 'make' compiler on how to compile and link the SmartMilk software.
 
-- Now type `make` to use this Makefile to generate `SmartMilk`, the executable file that can now be run from the command-line by typing: `./SmartMilk`. 
+- Now type `make` to use this Makefile to generate `SmartMilk`, the executable file that can now be run from the command-line by typing: `./SmartMilk` 
 
 The program will then start with a quick pop-up of the SmartMilk logo (expertly designed by Alex), and then fire straight into plotting the milk temperature data on the Qt5 interface. 
