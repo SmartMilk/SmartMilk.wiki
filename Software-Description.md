@@ -26,9 +26,7 @@ The scripts involved in sending and receiving the user-defined messages from the
 3. `prowl3.pl`
 
 
-4. `prowlApiKey.txt`
-
-Contains your Prowl API key generated from the website (see Home page). This is accessed by each of the `prowl.pl` scripts for specifying your Prowl account as the location to send the messages to. Copy and paste your own API key into this file.
+4. `prowlApiKey.txt`: contains your Prowl API key generated from the website (see Home page). This is accessed by each of the `prowl.pl` scripts for specifying your Prowl account as the location to send the messages to. Copy and paste your own API key into this file.
 
 ## Compiling and Running SmartMilk
 The project file (`SmartMilk.pro`) is used to compile the git repository for running on your own computer.
