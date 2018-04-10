@@ -8,9 +8,9 @@ The programs involved in the design and construction of the Qt5 GUI are listed b
 
 1. `main.cpp`: constructs the GUI window, calls the `timerEvent()` function every 10ms, and executes the application. 
  
-2. `window.h`: contains the variables, classes, and objects needed to build the GUI window (e.g. buttons, labels, plot layout, threshold colours and values, etc).
+2. `window.h`: contains the variables, classes, and objects needed to build the GUI window (e.g. buttons, labels, plot layout, threshold colours and values, etc) and attach data to the figure.
 
-3. `window.cpp`: contains the implementations of the everything defined in `window.h`, in addition to the function for reading temperature measurements from the DS18B20 probe.
+3. `window.cpp`: contains the implementations of the everything defined in `window.h`. Also defines the shell scripts for accessing prowl scripts, in addition to the function for reading temperature measurements from the DS18B20 probe.
 
 - 
 
