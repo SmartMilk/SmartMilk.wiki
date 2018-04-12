@@ -19,6 +19,8 @@ As we stated on the main page of the wiki, the listed hardware will only get the
 10. Milk container
 
 The idea we had for SmartMilk's operation is that the milk would sit on top of the raspberry pi box, which could then be semi-permanently bound to the milk carton using adhesive stickers or something like blu-tak. You could then drill a watertight hole into the milk carton and fit the probe through. To avoid having to do this for every milk container, you could either use a singular refillable milk container, or just leave the probe near the milk container to get a rough sense of the milk's temperature, though obviously at the cost of having accurate measurements. 
+
+Messages will be sent through Wi-fi, so the USB wi-fi adapter will be needed here. [Check out this tutorial to get you started. ](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-3-network-setup/setting-up-wifi-with-occidentalis)
  
 The raspberry pi's minimum operating temperature is 0*C, so as long as your fridge isn't extremely cold it should operate without issue. 
 
