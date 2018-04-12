@@ -8,15 +8,17 @@ _[Note: numeric list (1., 2., etc) specifies the program and its overall purpose
 ## Qt5 Graphical User Interface (GUI)
 The programs involved in the design and construction of the Qt5 GUI are listed below:
 
-1. `main.cpp`: constructs the GUI window, calls the `timerEvent()` function every 10ms, and executes the application. 
+1. `main.cpp`: loads a splash screen while the program loads, constructs the GUI window and executes the application. 
  
-2. `window.h`: contains the variables, classes, and objects needed to build the GUI window (e.g. buttons, labels, plot layout, threshold colours and values, etc) and attach data to the figure.
+2. `window.h`: contains the variables, classes, and objects needed to build the GUI window (e.g. buttons, labels, plot layout, threshold colours and values, etc) and attach data to the figure. Also defines the shell scripts for accessing prowl scripts.
 
-3. `window.cpp`: contains the implementations of the everything defined in `window.h`. Also defines the shell scripts for accessing prowl scripts, in addition to the function for reading temperature measurements from the DS18B20 probe.
+3. `window.cpp`: contains the implementations of the everything defined in `window.h`, it creates all the main features of the GUI and plots the temperature values in real time. It also uses said temperature values to determine whether a countdown timer to send Prowl messages will be started. 
+
+4. `tempread.cpp` : is a QThread class which intakes values from the temperature sensor and passes it to the Window class. The thread is initialized in Window's constructor class `Window::Window() `and closed in Window's destructor class `Window::~Window()`. 
+
+5. `tempread.h` : header file for the Tempread QThread class. 
 
 - `shellScript1, shellScript2, and shellScript3`: to send the messages to your phone automatically (as opposed to sending them manually, via the Home page instructions) we defined three shell scripts at the beginning of the window.cpp program, one for each prowl.pl script. The shell scripts act as a bridge between the Perl and C++ programs, and work by accessing their respective prowl scripts using the `perl` command, and then running when a particular condition is satisfied. The appropriate shell script is then called by invoking the `system()` function. 
-
-- `tempreadbuster()`: function for reading the temperature measurements, and storing the values in the `a` pointer variable. Sets up path to DS18B20, opens w1 devices directory, and reads temperature infinitely until program stopped. Closes open w1 files after each iteration to clean up space for next reading.
 
 ## Prowl App Communication
 The scripts involved in sending and receiving the user-defined messages from the RPi to the smartphone app, respectively, are listed below:
