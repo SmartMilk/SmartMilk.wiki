@@ -1,7 +1,6 @@
 **Responsiveness of the Application**
 
-In it's final state, we feel SmartMilk has the appropriate level of responsiveness in the context of its application; our main priority was making sure the timers to sending Prowl messages actually count down 1 second at a time, which it 
-
+In it's final state, we feel SmartMilk has achieved the appropriate level of responsiveness in the context of its application; our main priority was making sure the timers to sending Prowl messages actually count down 1 second at a time, which it does even after longer periods of time (we tested its accuracy up to an hour and a half). Unfortunately, the system does offset its timer countdown by 5 seconds each time it sends the Prowl message, but within the context of the application we feel this isn't a fatal flaw; since the condition and environment of each milk sample can't be assessed, the timer countdowns are more of a suggestion based on general health guidelines rather than a clear-cut "Your milk is OK/ inconsumable" situation. 
 
 **Sampling Rate**
 
@@ -21,21 +20,16 @@ Just 1, for the temperature sensor.
 
 **Low Level Implementation**
 
-Userspace is used over Kernel. Although Kernel is much faster, it is far more complex and it can result in accidentally overwriting important parts of the operating system. As this is our first c++ project, userspace is a no brainer. 
+Userspace is used over Kernel. Although Kernel is much faster, it is far more complex and it can result in accidentally overwriting important parts of the operating system. As this is our first c++ project, usage of userspace is a no brainer. 
 
 7. Data flow from hardware to GUI to output with data formats, latencies,
 processing and conversions.
 
 -TBD
 
-8. Buffering of data: how many samples?
+**Buffering of data**8. Buffering of data: how many samples?
 
--TBD
-
-9. How does the buffering impact on the realtime performance and how much
-latency is introduced?
-
--TBD
+Temperature is retrieved in a buffer sample with 8-bit resolution (approximately +-0.5*C). 8-bit resolution is the typical choice for applications which do not need precise resolution, which we feel is appropriate for the project. Additionally, increasing the resolution will also increase the DS18B20 conversion time: at 12-bit resolution, the conversion time increases from ~90ms to a whopping 750ms, which would significantly decrease the responsiveness of our application. 
 
 **Postprocessing of Data**
 
@@ -53,7 +47,9 @@ The GUI is implemented by QT5, which can be viewed on a computer monitor. Howeve
 
 SmartMilk uses 2 classes, Window and Tempread. Window is the "main" class, where the resulting QT plots, timer countdowns and Prowl perl script executions are carried out. Tempread is a QThread class which carries out the temperature readings and leaves pointers for the plotUpdate() and timerCountdown() functions of the Window class to simultaneously access. 
 
-In terms of testing, we first built the Tempread class as its own executable c++ program, once we were happy with the results we then constructed the Window class. For several iterations of SmartMilk, the tempread existed as its own independent function inside Window's .cpp file, not inheriting from any classes. While this was happening, we constructed individual elements of the GUI and tested each feature one at a time (first starting with a single plot, then adding in the temperature thresholds then adding temperature scale buttons). We then implemented timers which were first tested by sending system messages instead of executing Prowl scripts, then adding in the Prowl script execution once that was successful. Upon successfully implementing the countdown timers, although they achieved their functionality, they did not countdown in real time correctly, and the overall responsiveness of the application had became sub-par. This lead us to move the Tempread function to its own QThread class, which drastically improved the responsiveness of the application. 
+In terms of testing, we first built the Tempread class as its own executable c++ program, once we were happy with the results we then constructed the Window class. For several iterations of SmartMilk, the tempread existed as its own independent function inside Window's .cpp file, not inheriting from any classes. While this was happening, we constructed individual elements of the GUI and tested each feature one at a time (first starting with a single plot, then adding in the temperature thresholds then adding temperature scale buttons). We felt it would be unnecessary to construct and test these features in separate .cpp files since most changes were fairly minor. We then implemented timers which were first tested by sending system messages instead of executing Prowl scripts, then adding in the Prowl script execution once that was successful. Upon successfully implementing the countdown timers, although they achieved their functionality, they did not countdown in real time correctly, and the overall responsiveness of the application had became sub-par. This lead us to move the Tempread function to its own QThread class, which drastically improved the responsiveness of the application. 
+
+Since it would be impractical otherwise, testing with the temperature sensor was always carried out at room temperature, with our thresholds to initiate countdown temperatures usually being 2 or 3 degrees higher than the room temperature, which we would control by gripping the sensor, making it warmer. The countdown to sending messages were also significantly shorter than they are in the real program (10 - 15 seconds instead of 15 minutes - 2 hours).  
 
 An instance of when Unit Testing came in extremely handy was when we had significant long-running bug in our program which could not be identified as a compiler error. When running the SmartMilk program, after 15 minutes the program would stop running due to a "too many open files" issue, and we could not determine whether this was an issue relating to our QT plot or the temperature sensor readings. By enabling only the most essential parts of the program, and then 1 process at a time, we were eventually able to locate the source of our error (our close() function in the TempRead class was not located in the right loop) and fix it. 
 
