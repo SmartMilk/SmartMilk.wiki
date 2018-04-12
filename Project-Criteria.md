@@ -27,7 +27,7 @@ processing and conversions.
 
 -TBD
 
-**Buffering of data**8. Buffering of data: how many samples?
+**Buffering of data**
 
 Temperature is retrieved in a buffer sample with 8-bit resolution (approximately +-0.5*C). 8-bit resolution is the typical choice for applications which do not need precise resolution, which we feel is appropriate for the project. Additionally, increasing the resolution will also increase the DS18B20 conversion time: at 12-bit resolution, the conversion time increases from ~90ms to a whopping 750ms, which would significantly decrease the responsiveness of our application. 
 
