@@ -14,7 +14,7 @@ The programs involved in the design and construction of the Qt5 GUI are listed b
 
 3. `window.cpp`: contains the implementations of the everything defined in `window.h`, it creates all the main features of the GUI and plots the temperature values in real time. It also uses said temperature values to determine whether a countdown timer to send Prowl messages will be started. 
 
-4. `tempread.cpp` : is a QThread class which intakes values from the temperature sensor and passes it to the Window class. The thread is initialized in Window's constructor class `Window::Window() `and closed in Window's destructor class `Window::~Window()`. 
+4. `tempread.cpp` : is a QThread class which intakes values from the temperature sensor and passes it to the Window class. The thread is initialized in Window's constructor `Window::Window() `and closed in Window's destructor  `Window::~Window()`. 
 
 5. `tempread.h` : header file for the Tempread QThread class. 
 
