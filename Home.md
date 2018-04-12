@@ -18,7 +18,7 @@ Additional graphical output will be sent to a PC monitor which uses Qt5 to displ
 Figure 1: Schematic of SmartMilk
 
 # Hardware
-The hardware listed below are the essentials needed to get the program up and running, but in order to get the best out of the program and gain full utility of the program, we recommend you check out the "Getting the most out of SmartMilk" page which will show you how you can use our program the way we intended it! 
+The hardware listed below are the essentials needed to get the program up and running, but in order gain full utility of the program, we recommend you check out the "Getting the most out of SmartMilk" page which will show you how you can use our program the way we intended it! 
 
 1. Raspberry Pi (we used Model B Rev 2)
 2. DS18B20 Waterproof Temperature Sensor
