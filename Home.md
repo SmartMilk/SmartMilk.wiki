@@ -9,7 +9,7 @@ The temperature sensor's probe is placed inside the user's milk container (ideal
 
 Three messages will be communicated to the user's phone:
 1. After 15 minutes, a message will be sent to warn the user that they have left their milk out of the fridge, and prompt them to put it back. This message is for those still at home who have merely forgotten about the milk. 
-2. When the milk has reached room temperature, the user will receive another notification warning them that they now have two hours to return it to the fridge.
+2. When the milk has reached room temperature, the user will receive another notification warning them that they now have two hours to return it to the fridge. This message is sent after the milk temperature has remained around room temperature for 20 seconds
 3. The final message will inform the user that their milk has been at room temperature for two hours, and that they should throw it out and buy more (as its highly recommended not to drink such milk!). 
  
 Additional graphical output will be sent to a PC monitor which uses Qt5 to display the temperature of the milk (Tmilk) in real time, with buttons for displaying temperature in Celsius or Farenheit. The overall system can be viewed in the diagram below.
@@ -75,3 +75,5 @@ Calum MacLellan - Communication, GUI, Wiki handling, Debugging
 [1] FDA 
 
 [2] WHO
+
+[3] nitrogen gas paper
