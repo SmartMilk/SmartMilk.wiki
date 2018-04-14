@@ -16,7 +16,9 @@ The programs involved in the design and construction of the Qt5 GUI are listed b
 4. `tempread.cpp` : is a QThread class which intakes values from the temperature sensor and passes it to the Window class. The thread is initialized in Window's constructor `Window::Window() `and closed in Window's destructor  `Window::~Window()`. 
 
 5. `tempread.h` : header file for the Tempread QThread class. 
- 
+
+The figure below shows the Qt5 GUI in action.
+
 ## Prowl App Communication
 The scripts involved in sending and receiving the user-defined messages from the RPi to the smartphone app, respectively, are listed below:
 
