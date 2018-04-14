@@ -1,7 +1,7 @@
 The software developed for this project has been written predominantly in C++, accessible through github via this link:
 https://github.com/SmartMilk/SmartMilk
 
-The scripts contained within the repository serve distinctive purposes, and this page describes the main components (or classes) of each of these scripts, and their purpose towards the overall software. 
+The scripts contained within the repository serve distinctive purposes, and this page describes the main components (or classes) of each of these scripts, and their purpose towards the overall software. Please refer to the code itself for details on each of the individual functions (e.g. those to create GUI plot and buttons, read in temperature, etc). 
 
 _[Note: numeric list (1., 2., etc) specifies the program and its overall purpose; bullet points define the functions contained within that program.]_
 
