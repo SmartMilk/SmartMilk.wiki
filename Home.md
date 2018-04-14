@@ -9,7 +9,7 @@ The temperature sensor's probe is placed inside the user's milk container (ideal
 
 Three messages will be communicated to the user's phone:
 1. After 15 minutes, a message will be sent to warn the user that they have left their milk out of the fridge, and prompt them to put it back. This message is for those still at home who have merely forgotten about the milk. 
-2. When the milk has reached room temperature, the user will receive another notification warning them that they now have two hours to return it to the fridge. This message is sent after the milk temperature has remained around room temperature for 20 seconds
+2. When the milk has reached room temperature [2], the user will receive another notification warning them that they now have two hours to return it to the fridge. This message is sent after the milk temperature has remained around room temperature for 20 seconds.
 3. The final message will inform the user that their milk has been at room temperature for two hours, and that they should throw it out and buy more (as its highly recommended not to drink such milk!). 
  
 Additional graphical output will be sent to a PC monitor which uses Qt5 to display the temperature of the milk (Tmilk) in real time, with buttons for displaying temperature in Celsius or Farenheit. The overall system can be viewed in the diagram below.
@@ -72,8 +72,8 @@ Alexander Jamieson - Data Acquisition, Hardware, GUI, Debugging
 Calum MacLellan - Communication, GUI, Wiki handling, Debugging
 
 # References
-[1] FDA 
+[1] Cold food storage advice by the Food and Drug Administration (FDA). Accessed Feb. 21 2018. URL: https://www.fda.gov/Food/ResourcesForYou/Consumers/ucm253954.htm 
 
-[2] WHO
+[2] Room temperature values according to the World Health Organisation (WHO). Accessed March 10 2018. URL: http://www.bbc.co.uk/news/magazine-12606943
 
-[3] nitrogen gas paper
+[3] Munsch-Alatossava P, Ghafar A, and Alatossava T: _Potential of Nitrogen Gas (N2) Flushing to Extend the Shelf Life of Cold Stored Pasteurised Milk_. Int. J. Mol. Sci.: 14; pp. 5668-85, 2013. doi:10.3390/ijms14035668
