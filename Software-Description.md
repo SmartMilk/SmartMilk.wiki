@@ -20,7 +20,6 @@ The programs involved in the design and construction of the Qt5 GUI are listed b
 The figure below shows the Qt5 GUI in action:
 
 ![alt text](https://github.com/SmartMilk/SmartMilk/blob/master/pics/smartmilkGUI.png)
-Figure 3: SmartMilk Qt5 GUI plotting the milk temperature data. 
 
 ## Prowl App Communication
 The scripts involved in sending and receiving the user-defined messages from the RPi to the smartphone app, respectively, are listed below:
