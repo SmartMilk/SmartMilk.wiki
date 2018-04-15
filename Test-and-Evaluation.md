@@ -21,6 +21,6 @@ There are, however, some areas that could be improved:
 
 - to eliminate the delay caused by sending the messages.  
 - a more attractive GUI could be designed.
-- custom-build our own app (e.g. Android or OS).
+- custom-build our own app (e.g. Android or iOS).
 - to implement the application for mobile use, to allow users to access real-time data remotely. 
 - according to [3], infusing pasteurised milk with nitrogen gas stunts bacterial growth and increases the shelf life of milk. Future work could combine our system with a circuit for opening a solenoid valve to release the gas into the milk when message 3 is sent. Whether one would be happy coming home to wash down a nice, warm glass of nitrogen gas-infused milk, however, is another matter...but in any case, it may be a fun DIY project nevertheless.
