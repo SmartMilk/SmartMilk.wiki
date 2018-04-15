@@ -25,9 +25,12 @@ Userspace is used over Kernel. Although Kernel is much faster, it is far more co
 **Data flow from hardware to GUI to output with data formats, latencies,
 processing and conversions**
 
-![alt text](https://github.com/SmartMilk/SmartMilk/blob/master/pics/dataFlow.pdf)
+![alt text](https://github.com/SmartMilk/SmartMilk/blob/master/pics/dataFlow.png)
 
-Milk temperature readings are read from the the DS18B20 probe, and stored as a character (`char`). It is then converted into a double
+Milk temperature (Tm) readings are initiailly read from the the DS18B20 probe and stored in a character array (`char`) from the `tempread.cpp` script. It is then converted into a double and stored in the `inVal` variable when the `signalData()` function (from `tempread.cpp`) is called from `plotUpdate()`in the `window.cpp` script. 
+This update function runs every 0.5s, and stores Tm in `truput` to account for button functionality (through `setCelsius()` and `setFarenheit()`). The application then plots `truput` alongside the fridge and room temperature thresholds (Tf and Tr resp.) on the GUI every 0.5s as well: this latency can be changed from the `timerP->setInterval()` function. 
+
+Finally, prowl messages are sent to the users phone, which introduces a 5s latency to the GUI plotting. Button clicking also adds a latency of 0.5s.
 
 **Buffering of data**
 
