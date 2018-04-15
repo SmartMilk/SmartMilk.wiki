@@ -21,7 +21,7 @@ The figure below shows the Qt5 GUI in action:
 
 ![alt text](https://github.com/SmartMilk/SmartMilk/blob/master/pics/smartmilkGUI.jpg)
 
-We set our room and fridge temperature thresholds to 21degC and 5degC respectively. To account for fluctuations in the the milk temperature once it reached room temperature, we defined a tolerance of 1.5degC (i.e. a lower bound of 19.5degC and upper bound of 21degC). 
+We set our room and fridge temperature thresholds to 21degC and 5degC respectively. To account for fluctuations in the milk temperature once it reached room temperature, we defined a tolerance of 1.5degC (i.e. a lower bound of 19.5degC and upper bound of 21degC). 
 
 ## Prowl App Communication
 The scripts involved in sending and receiving the user-defined messages from the RPi to the smartphone app, respectively, are listed below:
