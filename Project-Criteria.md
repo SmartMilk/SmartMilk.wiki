@@ -63,7 +63,7 @@ The hardware aspect (materials, circuit, PCB) of the project was fairly basic an
 
 **Version Control Software**
 
-Unsurprisingly, we used Git as our source of version control. Once we successfully managed to implement a working GUI, we named our first .exe file SmartMilkv1, and each successive version that implemented a new working feature was named SmartMilkv2, SmartMilkv3 etc, with the final version to be named simply SmartMilk. In hindsight, this was a poor choice of version numbering since each iteration was not actually anywhere near completion of the final product. In future projects we would name our updates as [Project]v0.1.1. Major updates would be confined to the 0.[] and minor confined to 0.0.[], and the final version just being [Project]v1. 
+Unsurprisingly, we used Git as our source of version control. Once we successfully managed to implement a working GUI, we named our first .exe file SmartMilkv1, and each successive version that implemented a new working feature was named SmartMilkv2, SmartMilkv3 etc, with the final version to be named simply SmartMilkApp. In hindsight, this was a poor choice of version numbering since each iteration was not actually anywhere near completion of the final product. In future projects we would name our updates as [Project]v0.1.1. Major updates would be confined to the 0.[] and minor confined to 0.0.[], and the final version just being [Project]v1. 
 
 **Publication of our project**
 
