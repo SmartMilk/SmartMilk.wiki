@@ -22,10 +22,12 @@ Just 1, for the temperature sensor.
 
 Userspace is used over Kernel. Although Kernel is much faster, it is far more complex and it can result in accidentally overwriting important parts of the operating system. As this is our first c++ project, usage of userspace is a no brainer. 
 
-7. Data flow from hardware to GUI to output with data formats, latencies,
-processing and conversions.
+**Data flow from hardware to GUI to output with data formats, latencies,
+processing and conversions**
 
--TBD
+![alt text](https://github.com/SmartMilk/SmartMilk/blob/master/pics/dataFlow.pdf)
+
+Milk temperature readings are read from the the DS18B20 probe, and stored as a character (`char`). It is then converted into a double
 
 **Buffering of data**
 
